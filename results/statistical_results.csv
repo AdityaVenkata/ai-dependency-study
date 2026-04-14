@@ -1,0 +1,6 @@
+Signal,Early Mean,Mid Mean,Late Mean,Direction,MW U-stat (E vs L),MW p-value,Effect Size (r),Significant (p<0.05),KW p-value
+Prompt Length,189.75,112.675,21.35,Decreases,100.0,0.0002,-1.0,Yes,0.0
+Specificity Score,0.205,0.203,0.156,Decreases,57.5,0.5952,-0.15,No,0.7144
+Attempt Rate,0.65,0.375,0.25,Decreases,87.0,0.0035,-0.74,Yes,0.0086
+Skepticism Rate,0.925,0.5,0.05,Decreases,100.0,0.0001,-1.0,Yes,0.0
+Context Richness,0.306,0.256,0.038,Decreases,98.0,0.0002,-0.96,Yes,0.0001
